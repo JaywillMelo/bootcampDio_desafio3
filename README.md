@@ -1,3 +1,56 @@
+## 🛡️ Especialização: Pentest Mentor
+
+> Evolução do DIO Agent feita como parte do desafio final do bootcamp
+> Santander – Cibersegurança do Zero à Prática (DIO).
+
+### A especialização e por quê
+Dei ao agente a especialização de mentor de pentest/AppSec: em vez de responder
+direto, ele confirma escopo e autorização, levanta contexto, classifica a
+vulnerabilidade (com MITRE ATT&CK) e sempre entrega impacto, probabilidade,
+severidade e correção no mesmo formato. Escolhi esse foco porque é a área de
+segurança que pretendo seguir.
+
+### Arquivos criados ou alterados
+- `skills/vulnerability-analysis/SKILL.md` e `README.md` — skill construída em
+  aula, seguindo o roteiro da Expert
+- `agent/knowledge/security-basics.md` — conhecimento de base construído em aula
+- `skills/pentest-mentor/SKILL.md` e `README.md` — especialização adicional
+  focada em pentest (melhoria que escolhi aplicar)
+- `agent/knowledge/pentest-basics.md` — conhecimento complementar (metodologia
+  de pentest, MITRE ATT&CK, regras de engajamento)
+- `agent/persona.md` — atualizado com as duas especializações
+- `AGENTS.md` — duas linhas novas na tabela de skills
+
+### Como rodar
+1. Clone este repositório.
+2. Instale o Hermes conforme a documentação do projeto original.
+3. Rode o Hermes num terminal aberto na pasta do projeto.
+4. Peça uma análise de segurança de um arquivo com vulnerabilidade (ex.: `agent/app.py`).
+
+### Testes realizados
+
+#### Teste 1 — Identificação da vulnerabilidade no arquivo app.py
+Pedi ao Hermes, como especialista em AppSec, que analisasse o `app.py` original.
+Ele encontrou a SQL Injection (CWE-89), citou o MITRE ATT&CK (T1190) e reescreveu
+o código usando consulta parametrizada.
+(images/app.py.png e app.py_1.png)
+
+#### Teste 2 — Validação da correção no arquivo app.py
+Foi aplicada a correção sugerida e pedi uma nova análise, para confirmar que a
+SQL Injection foi mitigada.
+(images/app.py_2.png e app.py_3.png)
+
+#### Teste 3 — Novo cenário, com a skill ativa
+Descrevi ao agente um cenário de um servidor Ubuntu de laboratório exposto na
+internet, para conferir se ele pergunta pelo contexto antes de sugerir qualquer
+comando — o comportamento definido no SKILL.md.
+(images/04-cenario-ubuntu.png)
+
+#### Teste 4 — Novo cenário, com as skills ativas
+(images/servidor.png / servidor_1.png / servidor_2.png / servidor_3.png)
+
+---
+
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
